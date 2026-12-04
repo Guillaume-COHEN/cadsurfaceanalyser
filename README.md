@@ -86,7 +86,7 @@ Pour `piece.stp`, dans le dossier du STEP (ou `--dossier-sortie`) :
 
 | Fichier | Contenu |
 |---|---|
-| `piece_Groupe_Tangent.stp` … `piece_Groupe_Cylindre.stp` | un STEP complet coloré par famille (`--familles-step` pour choisir) |
+| `piece_Groupe_Tangent.stp` … `piece_Groupe_Cylindre.stp` | un STEP complet coloré par famille (`--familles-step` pour choisir) | 
 | `piece_bspline_violet.stp` | faces B-spline en violet, autres en gris clair (`--sans-stp-bspline` pour l'éviter) |
 | `piece_groupes_tangents.json` | faces, groupes, familles, jonctions, résumé |
 | `piece_faces.csv` | une ligne par face (classification et caractéristiques) |
@@ -99,16 +99,16 @@ Pour `piece.stp`, dans le dossier du STEP (ou `--dossier-sortie`) :
 
 ## Familles de groupes
 
-| Famille | Faces regroupées |
-|---|---|
-| `Groupe_Tangent` | faces tangentes de proche en proche |
-| `Groupe_Coaxial` | surfaces de même axe |
-| `Groupe_Parallele` | plans de normales parallèles, ou surfaces d'axes parallèles |
-| `Groupe_Concentrique` | surfaces de même centre (ou sommet) |
-| `Groupe_Geometrique_Identique` | même surface infinie (même plan, même cylindre...) |
-| `Groupe_Coplanaire` | plan de référence commun (un tore a un plan médian et deux plans tangents) |
-| `Groupe_Plan` | faces planes de même vecteur normal, sens compris |
-| `Groupe_Cylindre` | faces cylindriques de même rayon (à `--tol-lin` près) |
+| Famille | Faces regroupées | Exemple |
+|---|---|---|
+| `Groupe_Tangent` | faces tangentes de proche en proche | <img src="https://github.com/Guillaume-COHEN/cadsurfaceanalyser/blob/main/docs/images/AeroTest_Tangents.png" alt="Description 1" width="150"> |
+| `Groupe_Coaxial` | surfaces de même axe  | <img src="https://github.com/Guillaume-COHEN/cadsurfaceanalyser/blob/main/docs/images/AeroTest_Coaxiaux.png" alt="Description 1" width="150"> |
+| `Groupe_Parallele` | plans de normales parallèles, ou surfaces d'axes parallèles | <img src="https://github.com/Guillaume-COHEN/cadsurfaceanalyser/blob/main/docs/images/AeroTest_Paralleles.png" alt="Description 1" width="150"> |
+| `Groupe_Concentrique` | surfaces de même centre (ou sommet) | <img src="https://github.com/Guillaume-COHEN/cadsurfaceanalyser/blob/main/docs/images/AeroTest_Concentriques.png" alt="Description 1" width="150"> |
+| `Groupe_Geometrique_Identique` | même surface infinie (même plan, même cylindre...) | <img src="https://github.com/Guillaume-COHEN/cadsurfaceanalyser/blob/main/docs/images/AeroTest_Identiques.png" alt="Description 1" width="150"> |
+| `Groupe_Coplanaire` | plan de référence commun (un tore a un plan médian et deux plans tangents) | <img src="https://github.com/Guillaume-COHEN/cadsurfaceanalyser/blob/main/docs/images/AeroTest_Coplanaires.png" alt="Description 1" width="150"> |
+| `Groupe_Plan` | faces planes de même vecteur normal, sens compris | <img src="https://github.com/Guillaume-COHEN/cadsurfaceanalyser/blob/main/docs/images/AeroTest_Plans.png" alt="Description 1" width="150"> |
+| `Groupe_Cylindre` | faces cylindriques de même rayon (à `--tol-lin` près) | <img src="https://github.com/Guillaume-COHEN/cadsurfaceanalyser/blob/main/docs/images/AeroTest_Cylindres.png" alt="Description 1" width="150"> |
 
 Dans chaque STEP, les faces d'un même groupe ont la même couleur ; les faces hors
 groupe sont grises. Pour `Groupe_Plan` et `Groupe_Cylindre`, un groupe d'une seule
